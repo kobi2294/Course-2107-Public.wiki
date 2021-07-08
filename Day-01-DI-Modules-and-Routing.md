@@ -55,5 +55,21 @@
 | Routing Module | 1-1 with each feature module, defines the routes of the module | Imported by the feature module |
 
 
+### Advanced routing scenarios in Angular
+* We talked about the role of the routing module
+* We saw how to create a feature module
+* We saw how to define nested routes and use a hierarchy of nested `router-outlets` to present them using the router
+* We saw how to define nested `redirectTo` so each feature module also defines the default sub page
+* We saw how to define lazy loading rules, so that when a subtree of routes is first accessed, the JS file is loaded from the server
+
+### Intro to GIT
+* We talked about source control evolution and focused on GIT
+* We saw what is the meaning of local repository and that you can work with a local repository on its own
+* We understood the meaning of `CheckOut` that sets the content of the folder to a snapshot of a specific version stored in the repository
+* We saw how to `stage` and `commit` versions
+* We saw how to `Push`, `Pull` and `Fetch` versions from the remote repository
+* We understood the conditions that are required in order to be able to `Push` to remote
+* We saw how to merge and resolve conflicts using VsCode
+
 
 
