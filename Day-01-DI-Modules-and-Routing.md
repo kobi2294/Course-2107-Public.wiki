@@ -36,4 +36,24 @@
 * We understood that there are 2 types of modules that we encounter when we work in angular
     * Typescript (NodeJS) modules - basically any typescript file that contains the keyword `export` at least once
     * Angular modules - any class that carries the `@NgModule` decorator
+* We understood that both types of modules involve the keywords `import` and `export` by they have very different meaning
+    * Typescript `import` and `export` allow us to use a typescript identifier outside of the file where it was defined
+    * Angular `import` and `export` are used to allow to use the `UI Extensions` declared in one module, in the templates declared in another.
+    * Angular `import` is also used to import the set of providers defined in the module inside the `root injector`
+* We saw that in order to use Module `B`'s components inside Module `A`, we need to directly import module `B` into module `A`
+* We saw that a module may export not just it declared UI extensions, but also the extension it imports from other modules
+* We saw that if 2 modules provide values for the same token, they overrun eachother. Which is why if modules that define a set of providers need to be imported multiple times, they usually provide a pair of static methods such as `forRoot` and `forChild` so that the same providers are not overridden.
+* We understood that for this reason, the angular team recommends the following set of module types to be used as conventions:
+
+
+| Module Type | Role | Imported ... |
+| --- | --- | --- |
+| App Module | The root module | Not imported, but bootstrapped |
+| Core Module | Provider for global services and values | Imported once by the root module |
+| Shared Module | Commonly used UI widgets | Imported many times by various modules |
+| Feature Module | A set of related components loaded by the router | Not imported but lazy loaded by the router |
+| Routing Module | 1-1 with each feature module, defines the routes of the module | Imported by the feature module |
+
+
+
 
