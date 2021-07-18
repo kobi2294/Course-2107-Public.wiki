@@ -28,3 +28,21 @@
 
 ### HTTP Interceptors
 * We saw how to create an interceptor - a service that implements the `HttpInterceptor` interface
+* We saw how to place in the in the http pipeline, by providing them using dependency injection, with the `HTTP_INTERCEPTORS` injection token
+* We saw how to create a side effect **before** the request is executed
+* We saw how to manipulate the request and send a modified request to the next handler in the queue
+* We saw that the next handler returns an observable of `HttpEvent`
+* We saw how to add a side effect **after** the request is done using the `tap` operator on the observable
+* We saw how to get data from an asynchronous service and combine it into the request using `swithcMap` operator
+
+### Components in Angular
+* We refreshed our memory about how to write a component and use `@Input` and `@Output`
+* We also saw that we can use `@Input` with property getters and setters instead of plain fields which allows us to respond to input changes
+* We saw another way to respond to input changes, using the `OnChanges` lifecycle hook
+
+### Content Projection
+* We saw how to use `<ng-content>` in order to project content into the component template
+* We saw that the content is created and initialized even if it is not projected at all
+* We saw that even if the content is projected more than once, it will never be duplicated. Instead each <ng-content> may select some parts of the content to project, but each part of the content will mostly be projected once.
+* We saw how to use `<ng-content select>` in order to divide different parts of the content between different content projectors
+* We saw how to inject the content into the component **typescript** by using the `ContentChild` and `ContentChildren` decorators
