@@ -36,3 +36,19 @@
 * We saw how to use `*ngComponentOutlet` directive in order to create an `Host View` declaratively.
 
 
+### Templates and Structural Directives
+* We understood a little more about the context that is used in templates
+    - The context may include any properties
+    - Templates may define local variables that will store a single context property value
+    - The tempaltes may define local variable without explicitly directing it to a property, in which case it will hold the value of a property called `$inplicit`
+* We understood that the `*` syntax is just a syntactic sugar for using templates
+    - Angular places the element and its content inside `<ng-template>` wrapper and places the directive on the template.
+    - Angular uses the **Microsyntax** rules in order to define template variables, and inject values into directive inputs
+* We have created our own implementation of `ngIf`
+* We then created a more sophisticated structural directive that repeats the template several times, and sends different context objects to each embedded view
+    - We held a list of created views with their contexts
+    - We responded to changes in input by incrementaly adding or removing embedded views and modifying the context of exiting ones
+* Finally we used structural diretives and the microsyntax to allow for easier creation of templates as parameters for compound components.
+    - Specifically, we injected a template from the component content, using `@ContentChild`
+
+### 
