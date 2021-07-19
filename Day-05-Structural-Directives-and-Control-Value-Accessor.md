@@ -51,4 +51,20 @@
 * Finally we used structural diretives and the microsyntax to allow for easier creation of templates as parameters for compound components.
     - Specifically, we injected a template from the component content, using `@ContentChild`
 
-### 
+### Custom Control Value Accessors
+* We creates 2 components that edit a value
+    - **Number Spinner** that allows to modify a numeric value by pressing + and -
+    - **Color Picker** that allows to modify a color value by setting its RGB components using sub form
+* We implemented the `ControlValueAccessor` interface 
+    - `writeValue` method in order to allow the form control to set the value of the component
+    - `registerOnChange` method in order to allow the form control to set a callback which we use to report that the value has changed
+    - `registerOnTouched` method in order to allow the form control to set a callback to be called when the control first becomes **touched**
+    - `setDisableState` optional method in order to allow the form control the enable and disable the component
+* We set a provider for the `NG_VALUE_ACCESSOR` injection token in order to register the component as a value accessor
+* We implemented the `Validator` interface 
+    - `validate` method in order to perform fixed validation on the component - validation that is always performed regardless of the definition of the FormControl
+* We set the provider for the `NG_VALIDATORS` injection token in order to register the component as a self validating form control
+* We saw how to take advantage of the `FormGroup` object in order to easily implement the component as a sub control. 
+    - Specifically we used the reactive nature of the FormGroup in order to push changes and touch modifications to the FormControl
+
+
