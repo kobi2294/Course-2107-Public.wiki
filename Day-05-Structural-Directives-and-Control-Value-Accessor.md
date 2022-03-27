@@ -1,4 +1,4 @@
-## Day 03 - Services, Dependency Injection and RxJS
+## Day 05 - Services, Structural Directives and Control Value Accessor
 ### Projects:
 |     |     |
 | --- | --- |
