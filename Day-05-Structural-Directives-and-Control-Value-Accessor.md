@@ -1,4 +1,4 @@
-## Day 05 - Services, Structural Directives and Control Value Accessor
+## Day 05 - Structural Directives and Control Value Accessor
 ### Projects:
 |     |     |
 | --- | --- |
